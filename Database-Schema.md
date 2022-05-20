@@ -6,11 +6,14 @@ Copy the following code to [JDL Studio](https://start.jhipster.tech/jdl-studio/)
 entity TicketSystemInstance {
 	name String,
     type TicketSystem required,
+    consumerKey String,
     url String required
 }
 
 entity AccessToken {
 	token String required,
+    salt String required,
+    refreshtoken String,
     expirationDate ZonedDateTime
 }
 
@@ -31,4 +34,4 @@ paginate * with infinite-scroll
 skipClient * except TicketSystemInstance
 
 microservice * with caseManagement
-
+```
