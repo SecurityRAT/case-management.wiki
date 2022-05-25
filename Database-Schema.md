@@ -18,7 +18,9 @@ entity AccessToken {
 }
 
 enum TicketSystem {
-	JIRA
+	JIRASERVER
+    JIRADATACENTER
+    JIRACLOUD
 }
 
 relationship OneToMany {
